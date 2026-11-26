@@ -1,0 +1,394 @@
+================================================================================
+PROPUESTA COMERCIAL · LUXEGRIP CATTLE BRAND
+VITRINA VIRTUAL 3D · PLAN COMERCIAL TODO EN UNO
+================================================================================
+
+Documento de estado del proyecto
+Fecha: 26 de noviembre de 2026 (reestructuración a propuesta de valor único,
+       un solo plan de $5.500.000 y 13 capítulos)
+Carpeta: C:\Users\User1\Desktop\nueva propuesta luxegrip
+
+
+1. QUÉ ES LA PROPUESTA HOY
+--------------------------------------------------------------------------------
+
+Una VITRINA VIRTUAL 3D: el sitio donde se exhiben los cinco modelos que la casa
+ya tiene modelados. No se modela nada de cero, no se vectoriza ningún logo y no
+se compra nada antes de verlo funcionando. Lo que se construye es la vitrina que
+pone esos modelos a girar, con su ficha técnica, la galería de la marca, el panel
+para cargar productos y la salida a la tienda que el cliente ya usa.
+
+   Lo que la casa entrega            Lo que recibe
+   --------------------------------  ------------------------------------------
+   Los 5 modelos 3D que ya existen   Los 5 modelos integrados, limpios,
+                                     con materiales PBR y optimizados
+   Los elementos gráficos de marca   Artes, ornamentos y texturas aplicados
+   La URL de su tienda actual        Salida a la tienda con la pieza elegida
+
+El enfoque anterior (tres planes escalonados: Esencial, Intermedio y Élite, con
+vectorizador de logo) se retiró. Ver el apartado 3 para el detalle del cambio.
+
+
+2. ESTRUCTURA DEL SITIO · 13 CAPÍTULOS
+--------------------------------------------------------------------------------
+
+  01 · Inicio ............... portada con video, propuesta y cifras clave
+  02 · Finalidad ............ qué gana el cliente, qué gana la compañía
+                               y el punto de partida: los 5 modelos que ya existen
+  03 · Galería .............. las cinco líneas exhibidas
+  04 · Ficha técnica ........ la ficha de producto y sus datos
+  05 · Antes y después ...... del archivo que ya existe a la pieza que gira
+  06 · Integración 3D ....... cómo se integra cada modelo y qué se entrega
+  07 · El plan .............. UNA sola card: comercial todo en uno
+  08 · Inversión ............ cifra única, qué incluye, pagos y mensualidad
+  09 · Desglose ............. cada peso justificado + add-ons + qué no incluye
+  10 · Precio justo ......... comparación con el mercado colombiano 2026
+  11 · Mantenimiento ........ $250.000/mes con Vercel y almacenamiento incluidos
+  12 · Portafolio ........... cinco muestras de producto, 3D y panel
+  13 · Contacto ............. WhatsApp, correo y condiciones
+
+Se eliminaron los capítulos de COTIZADOR, COMPARATIVA e INFRAESTRUCTURA. Sin
+escalones de precio no hay nada que comparar entre planes, y la infraestructura
+pasó a explicarse dentro del mantenimiento.
+
+
+3. QUÉ CAMBIÓ RESPECTO DE LA VERSIÓN DE TRES PLANES
+--------------------------------------------------------------------------------
+
+  ANTES: tres planes (Esencial $5.000.000 · Intermedio $11.700.000 ·
+         Élite $24.300.000), cotizador interactivo de cinco controles,
+         vectorizador de logo como diferencial y tres páginas de detalle.
+
+  AHORA: un solo plan de $5.500.000 (US$ 1.375) con mantenimiento de
+         $250.000/mes. Sin cotizador, sin comparativa entre planes, sin
+         vectorización de logo y con una sola página de detalle
+         (planes/comercial.html).
+
+  Se conservó el diseño de la card del plan Élite —marco, ornamento, arte,
+  placa de precio, calaveras y humo— porque es la card que el cliente eligió.
+  Solo cambió el rótulo (COMERCIAL · TODO EN UNO), el contenido y el precio.
+
+  Archivos eliminados en esta versión:
+    planes/esencial.html
+    planes/intermedio.html
+    planes/elite.html
+    js/cotizador.js
+
+
+4. PROPUESTA ECONÓMICA
+--------------------------------------------------------------------------------
+
+4.1 Cifra
+
+  Inversión única ................ $5.500.000 COP  /  US$ 1.375
+  Mantenimiento .................. $250.000 COP / mes  /  US$ 62,50
+  Forma de pago .................. 50% inicio · 30% revisión de mitad · 20% entrega
+  Plazo .......................... 5 a 6 semanas
+  Soporte incluido ............... 60 días post-lanzamiento
+
+  Tasa de referencia usada en toda la propuesta: $4.000 COP por dólar.
+
+4.2 De dónde salen los $5.500.000
+
+  Diseño UX/UI de la vitrina (5 plantillas) .................. $1.200.000
+  Frontend Next.js con visor 3D .............................. $1.600.000
+  Integración y optimización de los 5 modelos ................ $1.000.000
+  Ficha técnica y galería por línea ............................ $700.000
+  Elementos gráficos de marca (artes y ornamentos) ............. $500.000
+  Panel de catálogo y salida a la tienda ....................... $500.000
+                                                              -----------
+  Total desarrollo · 1 vitrina ............................... $5.500.000
+
+  La integración asume que los cinco modelos existen. Lo que no existe se cobra
+  como add-on, nunca como "a convenir".
+
+4.3 Add-ons
+
+  Modelo 3D desde cero (si la pieza no existe) ................ $600.000
+  Modelo adicional dentro de una línea ........................ $450.000
+  Animación 3D de producto (5–8 s, Blender) ................... $700.000
+  Catálogo de temporada (10 fichas nuevas) .................... $600.000
+  Versión en inglés de la vitrina ............................. $900.000
+  Fotografía de producto en set ............................... $90.000 / pieza
+
+4.4 Mantenimiento · $250.000 al mes
+
+  Un solo pago que ya incluye los proveedores. No llega factura aparte de
+  hosting ni de almacenamiento.
+
+    Vercel Pro · hosting y despliegues ....................... ≈ $85.000
+    Almacenamiento y CDN de modelos .......................... ≈ $45.000
+    Base de datos del catálogo ............................... ≈ $50.000
+    Monitoreo, parches, backups y ajustes .................... ≈ $70.000
+                                                             -----------
+    Total mensual ............................................  $250.000
+
+  Qué hace el servicio cada mes: monitoreo diario de uptime, actualización de
+  dependencias y parches de seguridad, verificación de backups, revisión de los
+  enlaces a la tienda y del visor, 1 hora de ajustes de contenido y reporte de
+  estado.
+
+  Lo único que queda por fuera es el DOMINIO: se registra a nombre de la marca
+  (≈ $60.000 el primer año, ≈ $250.000 la renovación anual). Si se administra
+  desde acá, la mensualidad queda en $270.000.
+
+4.5 Qué no incluye el plan
+
+  - Tienda con carrito y pasarela de pago propia
+  - Modelado de piezas que no existen (es add-on)
+  - Vectorización de logos o descarga de archivos vectoriales
+  - Fotografía de producto en set
+  - Redacción de textos más allá de la vitrina
+  - Campañas de pauta o gestión de redes
+
+
+5. COMPARACIÓN CON EL MERCADO (capítulo 10)
+--------------------------------------------------------------------------------
+
+  Vitrina a medida con visor 3D e integración de 5 modelos
+      mercado $16.000.000 – $26.000.000 ............ propuesta $5.500.000 (−79%)
+
+  Integración de un modelo al visor (limpieza, PBR, optimización)
+      mercado $700.000 – $1.400.000 ................ incluida × 5 (−100%)
+
+  Modelar una pieza desde cero
+      mercado $700.000 – $1.400.000 ................ $600.000 (−57%)
+
+  Animación 3D de producto (5–8 s)
+      mercado $2.500.000 – $4.500.000 .............. $700.000 (−72%)
+
+  Mantenimiento con hosting y almacenamiento incluidos
+      mercado $350.000 – $700.000 / mes ............ $250.000 / mes (−29%)
+
+  El descuento es grande porque el modelado ya está hecho: aquí se paga la
+  vitrina y la integración, no once piezas modeladas. El capítulo incluye a
+  propósito la fila de la plantilla comercial comprada ($1.500.000 –
+  $3.500.000) para mostrar el otro extremo: es más barata y no gira la pieza,
+  no trae ficha técnica ni muestra los modelos en 3D.
+
+
+6. CAPÍTULOS Y VIDEOS
+--------------------------------------------------------------------------------
+
+  Capítulo                Video de avance        REV
+  ----------------------  ---------------------  ---------------------
+  01 · Inicio             escena-01 (portada)    escena-01-rev
+  05 · Antes y después    escena-05              escena-05-rev
+  06 · Integración 3D     escena-07              escena-07-rev
+  09 · Desglose           escena-03              escena-03-rev
+  10 · Precio justo       escena-06              escena-06-rev
+  11 · Mantenimiento      escena-08              escena-08-rev
+  Pantalla de carga       loading.mp4            -
+
+  Quedan sin usar escena-02 y escena-04 (esta última era la del capítulo de
+  Comparativa, que ya no existe). Para cambiar el fondo de un capítulo basta
+  cambiar data-src-mp4 en la sección.
+
+  Trabajo ya aplicado a los videos (sigue vigente):
+    - Recorte inferior 720 -> 616 px para eliminar el subtítulo quemado; los
+      títulos ahora son HTML editable.
+    - Originales 1280x720, 24 fps, sin audio; tramos de 2,05 s desde 0,95 s.
+    - Versión invertida de cada tramo (-rev.mp4) para deshacer la escena al subir.
+    - H.264 perfil High, yuv420p, CRF 28 (26 en la carga), preset slow,
+      faststart, sin audio.
+    - Póster JPG por video para evitar el rectángulo negro.
+
+  Para regenerar un tramo:
+
+      ffmpeg -y -ss 0.95 -i "original.mp4" -t 2.05 \
+        -vf "crop=1280:616:0:0,hqdn3d=1.6:1.6:7:7" -an \
+        -c:v libx264 -profile:v high -level 4.0 -pix_fmt yuv420p -crf 28 \
+        -preset slow -movflags +faststart assets/video/escena-0X.mp4
+
+  Para la reversa se agrega ",reverse" al final del filtro.
+
+
+7. CÓMO FUNCIONA EL SITIO
+--------------------------------------------------------------------------------
+
+  - El proyecto es estático: no necesita build. Se publica tal cual en Vercel,
+    Netlify o GitHub Pages (raíz con index.html; /planes usa rutas relativas).
+  - Revisión local:  python -m http.server 8080  y abrir http://localhost:8080
+  - Con doble clic (file://) algunos navegadores bloquean los videos locales:
+    la propuesta se ve completa pero sin fondos animados.
+  - El deck (js/deck.js) controla la navegación: puntos generados desde
+    data-nav, flechas, contador y bloqueo de scroll por escena.
+  - La dirección del salto (avance o REV) se decide por el orden de los
+    capítulos, no por el scroll.
+  - Tras un salto se comprueba que la parada quedó alineada; si cambió el alto
+    de los capítulos anteriores (típico en móvil), se recoloca.
+  - El comparador antes/después (js/vitrina.js) no tiene dependencias externas.
+  - Las fichas de línea de la galería las arma js/lineas.js: los datos de las
+    cinco líneas viven en ese archivo, no en el HTML. Para cambiar textos,
+    medidas o imágenes de una línea se edita ahí y nada más.
+  - Caché: las hojas y los scripts llevan "?v=" en la URL. Al publicar cambios
+    hay que subir ese número. Versiones actuales: styles.css?v=tarjeta-clic01,
+    vitrina.css?v=vitrina05, vitrina.js?v=vitrina01, lineas.js?v=lineas01,
+    deck.js?v=jumpfix02, hero-video.js?v=retry01, sequence.js?v=retry01.
+  - Los videos no llevan pista de audio (se quitaron con -an). Chrome los trata
+    como "video sin audio" y los pausa cuando la pestaña queda en segundo plano;
+    por eso la reproducción se reintenta en vez de darse por perdida.
+
+
+8. VERIFICACIÓN REALIZADA
+--------------------------------------------------------------------------------
+
+  Estructura y navegación (comprobado en navegador, servidor local):
+    - 13 secciones con data-nav, 13 puntos en el deck y contador "01 / 13".
+    - Recorrido completo hacia adelante con la flecha: 01 Inicio -> 13 Contacto,
+      pasando por los 13 capítulos, y la flecha se deshabilita en el final.
+    - Recorrido completo hacia atrás: 13 Contacto -> 01 Inicio, y la flecha se
+      deshabilita en el principio. Sin callejones sin salida.
+    - Saltos directos desde los puntos del deck: cada punto cae en su capítulo.
+    - Sin errores de consola ni excepciones de JavaScript en ninguna pasada.
+
+  Videos:
+    - Cada capítulo con video arma su escena (is-armed), reproduce el tramo
+      hasta el final y recién ahí revela el texto y las cards
+      (is-revealed / is-cards). Verificado en 05, 09 y 11 por salto directo.
+    - Al retroceder, el capítulo reproduce su reversa (-rev.mp4).
+    - Los 6 videos y sus 6 reversas existen y responden 200; ningún 404.
+
+  Composición (medido en el navegador, sin desbordes horizontales):
+    - 1440 px: la card del plan queda centrada (880 px dentro de una columna de
+      1164 px), el mantenimiento va en 2 columnas.
+    - 390 px: la card del plan mide 318 px, el mantenimiento pasa a 1 columna y
+      el documento no genera scroll horizontal (scrollWidth = clientWidth).
+
+  Capítulo 03 (Galería) · ficha por línea:
+    - Los cinco botones «Ver la línea» ya no mandan a Contacto: abren un panel
+      con la ficha de esa línea (qué se ve en el visor y datos de la pieza).
+    - Probado cada botón: abre con su categoría, su imagen, sus 3 viñetas y sus
+      4 filas de ficha. Cierra con la X, con Escape y con clic en el fondo.
+    - Con el panel abierto las flechas del deck no cambian de capítulo y la
+      página no se desplaza; el panel desplaza su propio contenido.
+    - El foco entra al botón de cerrar al abrir y vuelve al botón de origen al
+      cerrar. El CTA «Quiero esta línea en la vitrina» cierra y lleva a Contacto.
+    - A 390 px el panel mide 351 px, las dos listas pasan a una columna y no
+      genera scroll horizontal en el documento.
+
+  Página de detalle planes/comercial.html:
+    - Abre sin errores de consola, con su portada, sello, maqueta del visor,
+      procesos, las cinco tablas y la tarjeta lateral de inversión.
+    - Repite el precio y la mensualidad en la ficha superior, la tarjeta lateral
+      y el cierre.
+    - Imágenes del portafolio referenciadas correctamente (carga diferida).
+
+  Correcciones de navegación y video aplicadas antes (siguen vigentes):
+    1) PORTADA SIN VIDEO. Cuando el navegador rechazaba la primera reproducción
+       (pestaña en segundo plano: Chrome pausa el video sin audio "para ahorrar
+       energía"), la portada se daba por terminada. Ahora se reintenta a los
+       250 ms, después a los 900 ms y, si sigue bloqueada, se espera a que la
+       pestaña vuelva al frente (js/hero-video.js).
+    2) MISMAS ESCENAS. js/sequence.js reintentaba una sola vez, en el mismo
+       instante. Ahora hace dos reintentos con espera y espera por visibilidad.
+    3) FLECHAS SIN DESTINO. El paso anterior/siguiente se calculaba con
+       posiciones medidas al cargar y el documento cambia de alto. Ahora el
+       destino se mide en vivo (js/deck.js, stepTarget).
+    4) SALTO A MEDIAS. Si el navegador frena los frames durante el despliegue
+       suave, el tween no terminaba y el tope de sección devolvía la página al
+       punto de partida. Ahora el tween se cierra igual en el destino y el
+       scrollend no cierra el salto mientras el tween corre.
+
+
+9. PENDIENTE / SIGUIENTES PASOS
+--------------------------------------------------------------------------------
+
+9.1 Bloqueantes (dependen del cliente)
+
+  1) LOS CINCO MODELOS: archivos .glb/.gltf/.blend (o .obj/.fbx) de las cinco
+     líneas, con sus texturas. Sin los archivos no arranca la integración.
+  2) ELEMENTOS GRÁFICOS: artes, ornamentos y texturas que se van a incorporar a
+     la vitrina. Si están en vector, mejor; si no, se trabaja con lo que haya.
+  3) URL DE LA TIENDA: a dónde apunta el botón "Comprar". Hoy los enlaces de la
+     galería y de las fichas van a #contacto.
+  4) DATOS DE CONTACTO: hoy están los del desarrollador (WhatsApp
+     +57 317 736 6474 y shoyosb@gmail.com). Confirmar con cuáles sale.
+  5) DOMINIO: definir .com o .com.co (cambia el costo del primer año).
+  6) VALIDACIÓN DEL PRECIO: si se mueve la cifra hay que tocar cinco sitios:
+     el hero, la card del plan, la sección Inversión, el desglose y la página
+     planes/comercial.html.
+
+9.2 Mejoras recomendadas (no bloqueantes)
+
+  7) Grabar un recorrido de 5 s por proyecto para que la vista previa del
+     portafolio sea video en lugar de captura.
+  8) Versión en inglés de la vitrina (hoy es add-on de $900.000).
+  9) Analítica de visitas y de qué línea se abre más en el visor.
+  10) Revisión formal de accesibilidad (axe) y "skip link" al contenido.
+
+
+10. NOTAS TÉCNICAS
+--------------------------------------------------------------------------------
+
+  - Para cambiar un precio: index.html (hero, card del plan, sección Inversión,
+    desglose y precio justo) y planes/comercial.html (ficha superior, tarjeta
+    lateral y cierre). Ya no hay cotizador que sincronizar.
+  - Los capítulos con video usan clases propias en css/vitrina.css: .gal-*,
+    .spec-*, .ba-* y .pipe-*. Todos los ajustes entran por la capa nueva para
+    no arriesgar la hoja original (styles.css).
+  - La sección de mantenimiento usa .maint-grid.cols2: dos columnas en pantalla
+    ancha y una en móvil. La regla vive al final de css/vitrina.css; no se usó
+    estilo en línea para no romper el responsive.
+  - El comparador antes/después no usa librerías: un input[type=range]
+    invisible mueve --p y el CSS recorta la capa del modelo con clip-path.
+  - El portafolio mantiene el mini tutorial del chatbot (js/portfolio.js) y la
+    card ampliada del deck (js/plan-zoom.js).
+  - Quedan sin uso tres imágenes: art-agentico.jpg, icon-agentico.png y
+    orn-skull-ia.png. Se conservan por si se reutilizan.
+  - Sin dependencias de JavaScript. Tipografías Cinzel e Inter por Google Fonts.
+  - Los textos de los capítulos están escritos para editarse: cada tarjeta es un
+    bloque independiente con su título y su párrafo.
+
+
+11. REGISTRO DE DECISIONES
+--------------------------------------------------------------------------------
+
+  - Se pasa de tres planes escalonados a UNA propuesta de valor única: sin
+    escalones el cliente no tiene que elegir y la conversación se concentra en
+    lo que sí importa (que sus modelos se vean bien y vendan).
+  - El diferencial deja de ser el vectorizador de logo y pasa a ser los modelos
+    que ya existen: el argumento es "esto ya está pagado, vamos a ponerlo a
+    trabajar". Eso permite bajar el precio sin bajar calidad de entrega.
+  - Se retira la vectorización de logo de todo el texto: no se está entregando.
+    Aparece una sola vez, en "Qué no incluye", y como add-on disponible después.
+  - El precio sube de $5.000.000 (entrada anterior) a $5.500.000 porque el plan
+    ahora incluye los cinco modelos integrados, que antes se cobraban aparte.
+  - El mantenimiento baja de $390.000 a $250.000 y absorbe Vercel y el
+    almacenamiento: un solo pago mensual, sin facturas de proveedor llegando
+    aparte. Es la parte que más ruido generaba en la conversación.
+  - El dominio queda por fuera de la mensualidad y a nombre de la marca: el
+    cliente no debe descubrir después que su dominio es de otro.
+  - Se eliminan los capítulos Cotizador, Comparativa e Infraestructura: sin
+    planes que comparar, la matriz pierde sentido, y la infraestructura se
+    explica mejor dentro del mantenimiento que en un capítulo propio.
+  - Se conserva el diseño de la card del plan Élite (marco, ornamento, arte,
+    placa, calaveras y humo) y solo cambia el contenido: es la card que el
+    cliente aprobó y la más vistosa de la propuesta.
+  - Se agrega el capítulo Inversión separado de El plan: la card vende, la
+    sección de inversión responde las objeciones (qué incluye, cómo se paga,
+    qué cuesta sostenerlo).
+  - Los capítulos con video se mantienen con los mismos tramos ya producidos;
+    no se produjo material nuevo.
+
+  - El capítulo 02 (Finalidad) se reescribió para la nueva finalidad: los cinco
+    enfoques de la marca exhibidos en un solo lugar, con los modelos que ya
+    existen como punto de partida. Se separó en dos preguntas (qué gana el
+    cliente / por qué incluirla) y se añadió el bloque «lo que nos entregas /
+    lo que recibes». También se unió la paleta: la card 02 y el bloque de
+    cierre venían en turquesa de la versión de IA y pasaron a dorado de marca.
+  - Las dos respuestas del capítulo 02 quedaron en modo objetivo, sin repetir la
+    misma idea con otras palabras: el cliente compra sin adivinar (gira la
+    pieza, ve la medida real 2″, 2½″ y 3″, elige el acabado y llega a la
+    tienda con la decisión tomada) y la compañía integra lo que ya pagó
+    (5 modelos, 0 modelado nuevo, $5.500.000 en 5–6 semanas y $250.000 al mes
+    de mantenimiento). El chip de resumen lo dice en una línea: «5 modelos ya
+    hechos · 1 vitrina · 1 precio · 0 modelado nuevo».
+
+  - En la galería, «Ver la línea» dejó de apuntar a Contacto: cada línea abre su
+    propia ficha dentro del capítulo, porque el enlace anterior no respondía
+    la pregunta que el visitante hace en ese punto (qué se exhibe en la línea).
+
+================================================================================
+FIN DEL DOCUMENTO
+================================================================================
